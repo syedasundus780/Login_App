@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="auth-container">
+    <div class="side-image">
+      <img src="Login_Signup_image.jpg" alt="Login Illustration" />
+    </div>
+    <div class="auth-box">
+      <h2>Welcome Back!</h2>
+      <p class="subtitle">Please enter your login details to continue</p>
+
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Enter your email" required />
+        <input type="password" id="login-password" placeholder="Enter your password" required />
+
+        <div class="form-options">
+          <label><input type="checkbox" id="rememberMe"> Remember Me</label>
+          <a href="forgot.html">Forgot Password?</a>
+        </div>
+
+        <button class="primary-btn" type="submit">Login to Account</button>
+      </form>
+
+      <div class="switch-link">
+        New here? <a href="signup.html">Create an account</a>
+      </div>
+
+      <p class="error" id="login-error"></p>
+    </div>
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
